@@ -1,3 +1,20 @@
+<div align="center">
+
+# Decentralized Finance Threat Matrix
+
+**Threat matrix for decentralized finance protocols.**
+
+<img alt="topic" src="https://img.shields.io/badge/topic-defi-security-064e3b?style=flat-square">
+<img alt="maintainer" src="https://img.shields.io/badge/maintainer-Dea%20Saka%20Kurnia%20Putra-0f766e?style=flat-square">
+<img alt="stars" src="https://img.shields.io/github/stars/DSKPutra/Decentralized-Finance-DeFi-Threats?style=flat-square&color=facc15">
+<img alt="last commit" src="https://img.shields.io/github/last-commit/DSKPutra/Decentralized-Finance-DeFi-Threats?style=flat-square">
+
+Maintained by [Dea Saka Kurnia Putra](https://github.com/DSKPutra) - AI Security & Blockchain - [PutraTalks](https://putratalks.vercel.app/)
+
+</div>
+
+---
+
 # Decentralized Finance Threat Matrix
 
 - **[v3.0.3 (v2022.08.23-303) (current release)](https://github.com/manifoldfinance/defi-threat/blob/master/v3.0.3.md)**
